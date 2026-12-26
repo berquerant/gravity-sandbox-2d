@@ -8,6 +8,13 @@ updates:
       default-days: 7
     commit-message:
       prefix: "ci"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -17,3 +24,10 @@ updates:
       default-days: 7
     commit-message:
       prefix: "ci"
+    groups:
+      npm-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
